@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YM Pool Service & Repair Inc. | Miami, FL</title>
+  <meta name="description" content="YM Pool Service & Repair Inc. – Pool maintenance, remodeling, leak detection & repairs in Miami. 10+ years experience." />
+
+  <style>
+    :root{
+      --bg:#f7f9fb; --card:#fff; --text:#0f172a; --muted:#334155;
+      --border:#e5e7eb; --brand:#0ea5e9; --shadow: 0 10px 25px rgba(2,6,23,.08);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:inherit}
+    .wrap{max-width:1000px;margin:0 auto;padding:22px}
+    header{background:#fff;border-bottom:1px solid var(--border)}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .brandrow{display:flex;align-items:center;gap:14px}
+    .logo{
+      width:64px;height:64px;border-radius:14px;border:1px solid var(--border);
+      background:#fff;object-fit:contain;box-shadow: var(--shadow);
+    }
+    h1{margin:0;font-size:30px;letter-spacing:.2px}
+    .tag{color:var(--muted);margin-top:4px;font-size:15px}
+    .pillbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .btn{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:12px 14px;border-radius:14px;border:1px solid var(--border);
+      background:#fff;text-decoration:none;font-weight:700;
+    }
+    .btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+    .btn.ghost{border-color:rgba(14,165,233,.55);color:#0369a1}
+    .btn.small{padding:9px 12px;border-radius:999px;font-weight:800}
+    .lang{
+      display:flex;gap:8px;align-items:center;flex-wrap:wrap;
+    }
+
+    main{padding:18px 0 90px}
+    .grid{display:grid;gap:14px;grid-template-columns:1fr}
+    @media(min-width:800px){.grid{grid-template-columns:1fr 1fr}}
+
+    .card{
+      background:var(--card);border:1px solid var(--border);
+      border-radius:18px;padding:18px;box-shadow: var(--shadow);
+    }
+    h2{margin:0 0 10px 0;font-size:20px}
+    ul{margin:10px 0 0 18px;color:var(--text)}
+    .muted{color:var(--muted);font-size:14px;line-height:1.45}
+
+    /* Gallery */
+    .gallery{
+      display:grid;gap:10px;grid-template-columns:repeat(2,1fr);
+    }
+    @media(min-width:700px){.gallery{grid-template-columns:repeat(4,1fr)}}
+    .gimg{
+      width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;border:1px solid var(--border);
+      background:#eef2f7;
+    }
+    .hint{margin-top:10px;font-size:13px;color:var(--muted)}
+    code{background:#eef2f7;padding:2px 6px;border-radius:8px}
+
+    /* Estimate form */
+    .form{display:grid;gap:10px}
+    .row{display:grid;gap:10px;grid-template-columns:1fr}
+    @media(min-width:700px){.row{grid-template-columns:1fr 1fr}}
+    input, textarea{
+      width:100%;padding:12px 12px;border-radius:14px;border:1px solid var(--border);
+      font-size:15px;outline:none;background:#fff;
+    }
+    textarea{min-height:110px;resize:vertical}
+    .note{font-size:12px;color:var(--muted)}
+    .footer{padding:14px 0 0;color:var(--muted);font-size:13px}
+
+    /* Sticky bottom bar */
+    .sticky{
+      position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--border);
+      padding:10px 12px;z-index:50;
+    }
+    .sticky .wrap{padding:0;max-width:1000px}
+    .stickybar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brandrow">
+        <!-- Put your generated logo in the same folder and name it: logo.png -->
+        <img class="logo" src="logo.png" alt="YM Pool Service & Repair Inc. logo" />
+        <div>
+          <h1>💦 YM Pool Service & Repair Inc.</h1>
+          <div class="tag" data-i18n="tagline">Professional Pool Services • Miami, FL • 10+ Years Experience</div>
+          <div class="pillbar">
+            <a class="btn primary" href="tel:+13057464016">📞 <span data-i18n="callNow">Call Now</span></a>
+            <a class="btn ghost" href="sms:+13057464016">💬 <span data-i18n="text">Text</span></a>
+            <a class="btn ghost" href="https://wa.me/13057464016" target="_blank" rel="noopener">🟢 WhatsApp</a>
+            <a class="btn ghost" href="#estimate">🆓 <span data-i18n="freeEstimate">Free Estimate</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="lang">
+        <span class="muted" data-i18n="language">Language:</span>
+        <button class="btn small" id="btnEN" type="button">🇺🇸 EN</button>
+        <button class="btn small" id="btnES" type="button">🇪🇸 ES</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <section class="card">
+      <h2 data-i18n="servicesTitle">Services</h2>
+      <ul>
+        <li data-i18n="s1">✔️ Pool maintenance</li>
+        <li data-i18n="s2">✔️ Pool remodeling</li>
+        <li data-i18n="s3">✔️ Leak detection & repairs</li>
+        <li data-i18n="s4">✔️ General pool repairs</li>
+      </ul>
+      <div class="hint" data-i18n="serviceHint">
+        Ask about weekly maintenance plans and repair estimates.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="whyTitle">Why Choose Us</h2>
+      <ul>
+        <li data-i18n="w1">✅ Over 10 years of experience</li>
+        <li data-i18n="w2">✅ Reliable & affordable</li>
+        <li data-i18n="w3">✅ High-quality workmanship</li>
+        <li data-i18n="w4">✅ Honest and professional service</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="galleryTitle">Photo Gallery</h2>
+
+      <!-- Replace these image files with YOUR photos (same folder). -->
+      <!-- Example filenames: photo1.jpg, photo2.jpg, etc. -->
+      <div class="gallery">
+        <img class="gimg" src="photo1.jpg" alt="Pool photo 1" />
+        <img class="gimg" src="photo2.jpg" alt="Pool photo 2" />
+        <img class="gimg" src="photo3.jpg" alt="Pool photo 3" />
+        <img class="gimg" src="photo4.jpg" alt="Pool photo 4" />
+      </div>
+
+      <div class="hint" data-i18n="galleryHint">
+        To add photos: put your images in this folder and name them <code>photo1.jpg</code>, <code>photo2.jpg</code>, etc.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="aboutTitle">About</h2>
+      <p class="muted" data-i18n="aboutText">
+        YM Pool Service & Repair Inc. provides professional pool maintenance, remodeling,
+        and repair services in Miami. With over 10 years of experience, your pool is in good hands.
+      </p>
+
+      <h2 style="margin-top:14px" data-i18n="contactTitle">Contact</h2>
+      <p class="muted">
+        <strong data-i18n="phone">Phone:</strong> <a href="tel:+13057464016">(305) 746-4016</a><br/>
+        <strong data-i18n="location">Location:</strong> Miami, FL<br/>
+        <strong data-i18n="hours">Hours:</strong> <span data-i18n="hoursValue">Mon – Sat</span>
+      </p>
+    </section>
+  </div>
+
+  <section class="card" id="estimate" style="margin-top:14px">
+    <h2 data-i18n="estimateTitle">Request a Free Estimate</h2>
+
+    <!-- This form uses your email app (free). You can upgrade later to a real web form. -->
+    <form class="form" action="mailto:YOUR_EMAIL_HERE?subject=Free%20Estimate%20Request%20-%20YM%20Pool%20Service" method="post" enctype="text/plain">
+      <div class="row">
+        <input name="Name" placeholder="Name / Nombre" required />
+        <input name="Phone" placeholder="Phone / Teléfono" required />
+      </div>
+      <div class="row">
+        <input name="Address" placeholder="Address (optional) / Dirección (opcional)" />
+        <input name="Service" placeholder="Service needed / Servicio" />
+      </div>
+      <textarea name="Message" placeholder="Message / Mensaje (pool issue, leak, remodel, etc.)"></textarea>
+      <button class="btn primary" type="submit">📩 <span data-i18n="send">Send</span></button>
+      <div class="note" data-i18n="emailNote">
+        Tip: Replace <code>YOUR_EMAIL_HERE</code> with your email in the code to receive requests.
+      </div>
+    </form>
+
+    <div class="footer">© <span id="y"></span> YM Pool Service & Repair Inc.</div>
+  </section>
+</main>
+
+<!-- Sticky buttons -->
+<div class="sticky">
+  <div class="wrap">
+    <div class="stickybar">
+      <a class="btn primary" href="tel:+13057464016">📞 <span data-i18n="callNow">Call Now</span></a>
+      <a class="btn ghost" href="sms:+13057464016">💬 <span data-i18n="text">Text</span></a>
+      <a class="btn ghost" href="https://wa.me/13057464016" target="_blank" rel="noopener">🟢 WhatsApp</a>
+      <a class="btn ghost" href="#estimate">🆓 <span data-i18n="freeEstimate">Free Estimate</span></a>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Year
+  document.getElementById("y").textContent = new Date().getFullYear();
+
+  // Simple bilingual dictionary
+  const dict = {
+    en: {
+      language: "Language:",
+      tagline: "Professional Pool Services • Miami, FL • 10+ Years Experience",
+      callNow: "Call Now",
+      text: "Text",
+      freeEstimate: "Free Estimate",
+      servicesTitle: "Services",
+      s1: "✔️ Pool maintenance",
+      s2: "✔️ Pool remodeling",
+      s3: "✔️ Leak detection & repairs",
+      s4: "✔️ General pool repairs",
+      serviceHint: "Ask about weekly maintenance plans and repair estimates.",
+      whyTitle: "Why Choose Us",
+      w1: "✅ Over 10 years of experience",
+      w2: "✅ Reliable & affordable",
+      w3: "✅ High-quality workmanship",
+      w4: "✅ Honest and professional service",
+      galleryTitle: "Photo Gallery",
+      galleryHint: "To add photos: put your images in this folder and name them photo1.jpg, photo2.jpg, etc.",
+      aboutTitle: "About",
+      aboutText: "YM Pool Service & Repair Inc. provides professional pool maintenance, remodeling, and repair services in Miami. With over 10 years of experience, your pool is in good hands.",
+      contactTitle: "Contact",
+      phone: "Phone:",
+      location: "Location:",
+      hours: "Hours:",
+      hoursValue: "Mon – Sat",
+      estimateTitle: "Request a Free Estimate",
+      send: "Send",
+      emailNote: "Tip: Replace YOUR_EMAIL_HERE with your email in the code to receive requests."
+    },
+    es: {
+      language: "Idioma:",
+      tagline: "Servicios Profesionales de Piscinas • Miami, FL • Más de 10 años de experiencia",
+      callNow: "Llamar",
+      text: "Texto",
+      freeEstimate: "Estimado Gratis",
+      servicesTitle: "Servicios",
+      s1: "✔️ Mantenimiento de piscinas",
+      s2: "✔️ Remodelación de piscinas",
+      s3: "✔️ Detección y reparación de fugas",
+      s4: "✔️ Reparaciones generales de piscinas",
+      serviceHint: "Pregunte por planes de mantenimiento semanal y estimados de reparación.",
+      whyTitle: "¿Por qué elegirnos?",
+      w1: "✅ Más de 10 años de experiencia",
+      w2: "✅ Confiable y económico",
+      w3: "✅ Trabajo de alta calidad",
+      reminder: "",
+      w4: "✅ Servicio honesto y profesional",
+      galleryTitle: "Galería de Fotos",
+      galleryHint: "Para agregar fotos: ponga sus imágenes en esta carpeta y nómbrelas photo1.jpg, photo2.jpg, etc.",
+      aboutTitle: "Sobre Nosotros",
+      aboutText: "YM Pool Service & Repair Inc. ofrece mantenimiento, remodelación y reparaciones de piscinas en Miami. Con más de 10 años de experiencia, su piscina está en buenas manos.",
+      contactTitle: "Contacto",
+      phone: "Teléfono:",
+      location: "Ubicación:",
+      hours: "Horario:",
+      hoursValue: "Lun – Sáb",
+      estimateTitle: "Solicitar un Estimado Gratis",
+      send: "Enviar",
+      emailNote: "Consejo: Reemplace YOUR_EMAIL_HERE con su correo en el código para recibir solicitudes."
+    }
+  };
+
+  const applyLang = (lang) => {
+    document.documentElement.lang = lang === "es" ? "es" : "en";
+    localStorage.setItem("ym_lang", lang);
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const key = el.getAttribute("data-i18n");
+      if (dict[lang] && dict[lang][key]) el.textContent = dict[lang][key];
+    });
+  };
+
+  // Buttons
+  document.getElementById("btnEN").addEventListener("click", () => applyLang("en"));
+  document.getElementById("btnES").addEventListener("click", () => applyLang("es"));
+
+  // Load saved preference
+  applyLang(localStorage.getItem("ym_lang") || "en");
+</script>
+</body>
+</html>
